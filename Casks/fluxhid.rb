@@ -2,7 +2,7 @@
 #
 # Lives in the tap repo MelikhanKundakci/homebrew-tap as Casks/fluxhid.rb
 # (tap name: melikhankundakci/tap). scripts/homebrew/update-cask.sh fills in
-# 1.0.6 and 35de949dab7e57c3f73182783aedc6b4b7e812eba391135d58fa23bf7035bca1 from a published GitHub release ZIP.
+# 1.0.7 and 764d7075d56b5b9d967cfc080cfcffc688d5dc909d384caf05bff076efafae9b from a published GitHub release ZIP.
 #
 # Install (once the tap is published):
 #   brew tap melikhankundakci/tap
@@ -12,8 +12,8 @@
 # `brew style` stays clean. No `license` stanza: it does not exist in the
 # current Cask DSL.
 cask "fluxhid" do
-  version "1.0.6"
-  sha256 "35de949dab7e57c3f73182783aedc6b4b7e812eba391135d58fa23bf7035bca1"
+  version "1.0.7"
+  sha256 "764d7075d56b5b9d967cfc080cfcffc688d5dc909d384caf05bff076efafae9b"
 
   url "https://github.com/MelikhanKundakci/FluxHID/releases/download/v#{version}/FluxHID-#{version}-macOS-Universal.zip"
   name "FluxHID"
