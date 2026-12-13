@@ -7,7 +7,7 @@ cask "sighthook" do
   desc "Native macOS menu bar watcher with on-device Vision OCR"
   homepage "https://github.com/MelikhanKundakci/SightHook"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "SightHook.app"
 
