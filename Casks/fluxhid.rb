@@ -12,8 +12,8 @@
 # `brew style` stays clean. No `license` stanza: it does not exist in the
 # current Cask DSL.
 cask "fluxhid" do
-  version "1.0.10"
-  sha256 "1dbe7f449065e6aadccaaf78af2bf293dc24cb3ac0683fc95e67ab1f91f3a328"
+  version "1.1.0"
+  sha256 "501b1ac3d9c799e180ce507e084e99abd43a76bd787d3c5d3da2527a810afaed"
 
   url "https://github.com/MelikhanKundakci/FluxHID/releases/download/v#{version}/FluxHID-#{version}-macOS-Universal.zip"
   name "FluxHID"
